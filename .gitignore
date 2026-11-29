@@ -36,4 +36,7 @@ desktop.ini
 
 # Vercel
 .vercel
+
+# Local environment files hold secrets
+.env*.local
 config.bat
